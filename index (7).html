@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Paradox of Stigma</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Work+Sans:wght@400;500;600;700&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+
+:root{color-scheme:dark;--wall:#262524;--wall2:#1d1c1b;--ink:#f1ede6;--mute:#b5ada2;--label:#f7f5f1;--lk:#1c1b1a;--red:#b23a2b;--light:255,233,196}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--wall);color:var(--ink);font:17px/1.6 "Work Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.sig{font-family:"EB Garamond",Garamond,Georgia,serif;line-height:1.05;text-wrap:balance;margin:0;font-weight:600}
+a{color:inherit}button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid rgb(var(--light));outline-offset:4px}
+.band{padding:clamp(32px,5vw,72px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+ <filter id="sh" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="10" stdDeviation="9" flood-color="#000" flood-opacity=".55"/></filter>
+ <filter id="bl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7"/></filter>
+ <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" result="n"/><feColorMatrix in="n" type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope=".18"/></feComponentTransfer><feBlend in="SourceGraphic" mode="multiply"/></filter>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d9b46a"/><stop offset=".45" stop-color="#8e6a2c"/><stop offset=".7" stop-color="#c59a4c"/><stop offset="1" stop-color="#6e4f1e"/></linearGradient>
+ <radialGradient id="scr" cx="45%" cy="40%" r="70%"><stop offset="0" stop-color="#8f8f8f"/><stop offset=".45" stop-color="#3c3c3c"/><stop offset="1" stop-color="#0c0c0c"/></radialGradient>
+ <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset=".35" stop-color="#fff" stop-opacity=".04"/><stop offset="1" stop-color="#fff" stop-opacity=".12"/></linearGradient>
+ <linearGradient id="cork" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9784a"/><stop offset="1" stop-color="#8a5f37"/></linearGradient>
+ <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf9f4"/><stop offset="1" stop-color="#e9e4d9"/></linearGradient>
+</defs></svg>
+
+<style>
+.entry{background:var(--wall)}
+.entry .wrap{display:block}
+.entry .wrap::after{content:"";display:block;clear:both}
+.entry .wrap>div:not(.intro){float:left;width:min(42%,500px);margin:0 clamp(28px,4vw,56px) 24px 0}
+.entry .ttl{margin-bottom:clamp(20px,3vw,40px)!important}
+@media(max-width:820px){.entry .wrap>div:not(.intro){float:none;width:auto;margin-right:0}}
+.gal{font-family:"Work Sans",sans-serif;font-size:14px;color:var(--mute);margin:0 0 18px;display:flex;gap:10px;align-items:center}
+.gal i{width:28px;height:2px;background:var(--red)}
+h1{font-size:clamp(48px,7vw,84px);letter-spacing:-.01em;font-weight:500}
+.entry .ttl{grid-column:1/-1;text-align:center;margin-bottom:clamp(4px,1vw,12px)}
+.sub{font-family:"Work Sans",sans-serif;font-size:18px;color:var(--mute);margin:16px 0 0}
+.sub.q{font-family:"EB Garamond",Garamond,Georgia,serif;font-weight:400;font-style:italic;font-size:clamp(26px,3.4vw,40px);line-height:1.25;letter-spacing:-.01em;color:#e4eaf0;max-width:30ch;padding:20px 24px;border-radius:8px;background:linear-gradient(100deg,rgba(128,148,168,.42) 0%,rgba(128,148,168,.18) 55%,rgba(128,148,168,0) 100%)}
+.sub.by{font-family:"Geist",system-ui,sans-serif;font-style:normal;font-weight:500;font-size:22px;letter-spacing:.01em}
+.intro h2{font-size:20px;color:var(--mute);font-weight:500;margin-bottom:14px;text-transform:uppercase;letter-spacing:.08em}
+.pts{margin:0;padding-left:1.1em;columns:2 300px;column-gap:40px}.pts li{margin:0 0 10px;break-inside:avoid}.pts li::marker{color:var(--red)}
+@media(max-width:820px){.entry .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band entry">
+  <div class="wrap">
+    <h1 class="ttl">The Paradox of Stigma</h1>
+    <div>
+      <p class="sub q">Why are people harmed by the opioid crisis blamed for their own addiction, and how does that stigma affect their mental health?</p>
+      <p class="sub by">Curated by Charlotte Polking</p>
+      <p class="cnote"><b>Content note:</b> This exhibit discusses addiction, overdose, and suicide. All readers should be advised. If you or someone you know is struggling, help is confidential: SAMHSA National Helpline, <a href="tel:18006624357">1-800-662-4357</a> (24/7), or call or text <a href="tel:988">988</a> for the 988 Suicide &amp; Crisis Lifeline.</p>
+    </div>
+    <div class="intro">
+      <h2>Introduction</h2>
+      <p>Why are people harmed by the opioid crisis blamed for their own addiction, and how does that stigma affect their mental health? It begins with how people treat them. Do you think about addicts as purely lazy and unmotivated? If so, there’s a reason. That is how the media and culture portray them. According to a study of news coverage about drug addiction, “the news media more often frame the problem as a criminal justice issue” (McGinty et al. 2016). Often pictured injecting drugs on street corners, addicts are looked at as “less-than” individuals, not carrying the same dignity as those who walk past them. Yet these artifacts peel back the veil on how addiction impacts lives, and how false social interpretations of such lives can fuel mental health issues, revealing a cycle of hurt.</p>
+      <p>Addiction has been around since man has, known formally as “a treatable, chronic medical disease involving complex interactions among brain circuits, genetics, the environment, and an individual’s life experiences” (American Society of Addiction Medicine 2019). In the United States, drug addiction-related deaths skyrocketed from 1999–2023 after the introduction of prescription opioids (Centers for Disease Control and Prevention n.d.). The entity widely blamed for the rapid increase in opioid use and death is Purdue Pharma, owned by the Sackler family. The Sacklers advertised their drug as non-addictive (Esch 2017), knowing full well how their product could take hold of anyone who blew out their knee at work or broke their ankle at football practice. They raked in tens of billions of dollars as a result (Esch 2017). Richard Sackler wrote to “hammer on the abusers in every way possible” (Associated Press 2019a), exposing the utter greed behind the addiction crisis. At the same time, the company tries to shift blame onto the people instead of the malicious tactics it used to get people addicted. From 1999 to 2023, an estimated 806,000 people in the U.S. died from opioid-related overdoses (Centers for Disease Control and Prevention n.d.). Drug stigmatization is itself a paradox: people are taken advantage of behind the scenes, they become addicted, and then are blamed for their own troubles. As the National Institute on Drug Abuse puts it, “People with addiction continue to be blamed for their disease” (2020).</p>
+      <p>A big contributor to blaming the sufferers remains the media. McGinty et al. found that “although experts agree that pharmaceutical companies’ failure to disclose the risks of opioid analgesics has contributed significantly to the current epidemic of abuse, only 8% of news stories mentioned this as a cause” (2016). Society’s understanding of addiction as a fault of the user is a skewed media narrative that this exhibit hopes to expose.</p>
+      <p>These artifacts reveal the truth of addiction as an evil separate from the character of the addict. They reverse media narratives that seek to put down addicts, further stigmatizing them. The following artifacts investigate opioid addiction’s impact on the mental health and lives of thousands, including those close to addicts. They also keep in mind the stories we cannot hear due to the tragic nature of addiction.</p>
+      <p>The exhibit sheds light on the stigmatization that addicts face through Soft White Underbelly’s interview of Becky, who shares her experience with stigma. Then William Stoehr’s painting shows his view of addiction stigma. After that, FRONTLINE’s Heroin Stories shares quotations of real people impacted by addiction stigma and its effect on their and their loved ones’ mental health. Next, Domenic Esposito’s Purdue spoon sculpture, used as protest in front of Purdue’s headquarters, shows the advantage the Sackler family took of people. Jeffrey Stockbridge’s Kensington Blues uncovers the truths of addiction through photographs and journal excerpts on the mental anguish associated with it. Finally comes Nan Goldin’s P.A.I.N. protest at the Guggenheim Museum.</p>
+      <p>The exhibit also touches on the “self-stigmatization” that can stem from such social norms, as addicts struggle with the mental paradox that they are both entirely in control, yet totally out of control. When society tells them similar narratives, nobody makes progress. The National Institute on Drug Abuse explains: “People with addiction internalize this stigma, feeling shame and refusing to seek treatment as a result” (2020). Because of stigma and despair, the mental health of addicts and the people around them suffers. The missing piece behind stigmatization is empathy, which this exhibit hopes to elicit. Every reader who sets that blame aside can become an advocate instead.</p>
+    </div>
+  </div>
+</header>
+
+<style>
+.hall{position:relative;background:var(--wall);padding-bottom:0}
+.hall h2{font-size:clamp(26px,3vw,34px)}
+.hall .lead{color:var(--mute);margin:8px 0 0;font-family:"Work Sans",sans-serif;font-size:15px}
+.wallrow{display:grid;grid-template-columns:repeat(var(--n,5),minmax(0,260px));justify-content:center;gap:clamp(12px,2vw,28px);margin-top:28px;align-items:start}
+.bay{position:relative;padding-top:70px;display:flex;flex-direction:column;align-items:center}
+.bay::before{content:"";position:absolute;left:-25%;right:-25%;top:6px;bottom:-30px;background:radial-gradient(closest-side at 50% 30%,rgba(var(--light),.26),rgba(var(--light),.08) 60%,rgba(var(--light),0));pointer-events:none}
+.bay::after{content:"";position:absolute;top:0;left:50%;width:46px;height:14px;transform:translateX(-50%);background:linear-gradient(#3a3836,#141312);border-radius:3px 3px 10px 10px;box-shadow:0 3px 0 rgba(var(--light),.5)}
+.obj{position:relative;background:none;border:0;padding:0;cursor:pointer;width:100%;max-width:220px;transition:transform .35s ease}
+.obj svg{display:block;width:100%;height:auto}
+.obj:hover,.obj:focus-visible{transform:translateY(-4px)}
+.wl{position:relative;display:block;margin-top:22px;width:100%;max-width:230px;background:#fbfaf7;color:#1c1b1a;padding:16px 16px 14px;border:0;border-radius:0;text-align:left;font:400 13px/1.4 "Work Sans",sans-serif;box-shadow:0 1px 2px #0005,0 6px 14px #0003;cursor:pointer;transition:box-shadow .2s}
+.wl:hover,.wl:focus-visible{box-shadow:0 1px 2px #0006,0 10px 22px #0005}
+.wl .ar{display:block;font-weight:600;font-size:14px;letter-spacing:.01em}
+.wl .ti{display:block;margin-top:2px;font-size:14px}
+.wl .ti i{font-style:italic}
+.wl .md{display:block;margin-top:8px;color:#3d3a36}
+.wl .cr{display:block;margin-top:10px;padding-top:8px;border-top:1px solid #e2ddd4;font-size:11.5px;color:#6b665e}
+.bench{max-width:640px;margin:56px auto 0;text-align:center}.bench svg{display:block;width:100%;height:auto}.bench p{margin:10px 0 0;font:15px "Work Sans",sans-serif;color:var(--mute)}
+.floor{height:clamp(90px,12vw,150px);margin-top:44px;background:
+ linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,0) 40%),
+ repeating-linear-gradient(90deg,transparent 0 118px,rgba(0,0,0,.25) 118px 120px),
+ linear-gradient(#6e5235,#4a3622);position:relative}
+.floor::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 45% 60% at 50% 0,rgba(var(--light),.16),transparent 70%)}
+.base{position:absolute;left:0;right:0;top:-10px;height:10px;background:#141312}
+@media(max-width:980px){.wallrow{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:40px}}
+@media(max-width:600px){.wallrow{grid-template-columns:repeat(2,minmax(0,1fr))}.wl{font-size:13px}}
+</style>
+<section class="band hall" aria-labelledby="hallH">
+  <div class="wrap">
+    <h2 id="hallH">Exhibits of Stigma</h2>
+    <div class="wallrow" id="wall"></div>
+  </div>
+  <div class="bench" aria-hidden="true"><svg viewBox="0 0 640 150">
+    <ellipse cx="320" cy="136" rx="300" ry="10" fill="#000" opacity=".45"/>
+    <g fill="#8c8f93"><rect x="78" y="70" width="10" height="64" rx="2"/><rect x="552" y="70" width="10" height="64" rx="2"/><rect x="112" y="70" width="8" height="60" rx="2" opacity=".6"/><rect x="520" y="70" width="8" height="60" rx="2" opacity=".6"/><rect x="78" y="112" width="42" height="6" rx="2" opacity=".7"/><rect x="520" y="112" width="42" height="6" rx="2" opacity=".7"/></g>
+    <rect x="40" y="56" width="560" height="18" rx="4" fill="#5a3c24"/>
+    <rect x="40" y="56" width="560" height="4" rx="2" fill="#7a5434"/>
+    <path d="M52 56c0-14 10-22 26-22h484c16 0 26 8 26 22z" fill="#1b1a19"/>
+    <path d="M70 40h500" stroke="#4a4744" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+    <g fill="#3a3734"><circle cx="160" cy="46" r="2.2"/><circle cx="260" cy="46" r="2.2"/><circle cx="380" cy="46" r="2.2"/><circle cx="480" cy="46" r="2.2"/></g>
+  </svg></div>
+</section>
+
+<style>
+.exit{background:var(--wall)}
+.exit .wrap{display:grid;grid-template-columns:minmax(0,16em) minmax(0,1fr);gap:clamp(20px,4vw,56px)}
+.exit h2{font-size:15px;color:var(--mute);font-weight:500}
+.exit p{font-family:"EB Garamond",Georgia,serif;margin:0 0 14px;font-size:clamp(22px,2.6vw,30px);line-height:1.4;max-width:62ch}
+.src{background:var(--wall);color:var(--ink)}
+.src h2{font-size:26px}
+.src ol{margin:18px 0 0;padding-left:1.2em;max-width:82ch;font-size:16px}.src li{margin:0 0 12px}
+.src a{overflow-wrap:anywhere}
+@media(max-width:700px){.exit .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band exit" aria-labelledby="exH">
+  <div class="wrap">
+    <h2 id="exH">Closing</h2>
+    <div>
+      <p>Several artifacts depict different aspects of the stigmatization process. First, sources of public stigma toward people with addiction include the Sackler family’s efforts to promote opioids as safe and blame “the abusers,” as well as some news outlets that depict addicts mainly as criminals (McGinty et al. 2016). Work by Stoehr depicts public attitudes about addicts. Second, public stigma causes negative attitudes and beliefs about addicts, including perceptions that they are less worthy. Interviewees in the FRONTLINE series report stigma and shame experienced by family members of addicts. Third, other mental health issues arise from stigma, including Becky’s self-stigma and low self-esteem, as well as Kensington Blues, which describes mental and physical health problems associated with addiction. Other effects of stigma include social withdrawal and failure to seek treatment (Bakos-Block et al. 2024).</p>
+      <p>What these artifacts tell us is a lack of understanding that addiction is a condition people do not seek or desire. The last two artifacts in this exhibit shift blame onto others responsible for causing it. Publicly, the Esposito spoon sculpture blames others with power for causing addiction and injuring family members. P.A.I.N. attributes blame for addiction to the Sackler family in a “blizzard” of prescriptions (Angeleti 2019).</p>
+      <p>The goal of this exhibit is to reduce unwarranted stigma toward addicts and increase empathy for them. Society should understand the struggles of addicts and want to help them. Stigma can make it harder for addicts to receive help. Do addicts receive help more quickly when the public perceives addiction as a medical issue rather than a criminal one? There is one less person who stigmatizes addicts for every person who empathizes with them.</p>
+    </div>
+  </div>
+</section>
+<section class="band src" aria-labelledby="srcH">
+  <div class="wrap">
+    <h2 id="srcH">Bibliography</h2>
+    <ol id="bib"></ol>
+  </div>
+</section>
+
+<style>
+#wall .tdoc{height:330px;width:min(100%,290px)}
+.tdoc{position:relative;display:block;text-align:left;background:#fbf9f4;color:#1c1b1a;padding:22px 22px 18px;border:10px solid #151413;box-shadow:0 14px 26px #0009;overflow:hidden;font:13px/1.55 "EB Garamond",Georgia,serif}
+.tdoc.pull{display:flex;flex-direction:column;justify-content:center;padding:28px 26px}
+.tdq{display:block;font:500 clamp(20px,1.9vw,24px)/1.3 "EB Garamond",Georgia,serif}
+.tdb{display:block;margin-top:14px;font:13px/1.4 "Work Sans",sans-serif;color:#3d3a36}
+.tdh{display:block;font:600 13px "Work Sans",sans-serif;margin-bottom:10px;padding-bottom:8px;border-bottom:1px solid #d8d1c4}
+.tdp{display:block;margin:0 0 10px}
+.tds{display:block;font:11.5px "Work Sans",sans-serif;color:#6b665e;margin-top:6px}
+.tdoc.big{font-size:15.5px;max-height:68vh;overflow:auto;padding:28px 30px 22px}
+.stage .pc.tx{width:min(460px,92%)}
+#wall.wallrow{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:64px;column-gap:clamp(20px,4vw,56px)}
+#wall .obj{max-width:none;width:100%;height:360px;display:flex;align-items:center;justify-content:center}
+#wall .obj>svg{width:auto;height:100%;max-width:100%}
+#wall .ph.ok{display:inline-block}
+#wall .ph img{width:auto;height:auto;max-width:100%;max-height:310px}
+#wall .ph-screen img{width:340px;max-height:none}
+#wall .grp.ok{display:grid;grid-template-columns:1fr 1fr;gap:12px;width:min(100%,290px)}
+#wall .wl{max-width:300px}
+@media(max-width:980px){#wall.wallrow{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){#wall.wallrow{grid-template-columns:minmax(0,1fr)}#wall .obj{height:300px}#wall .ph img{max-height:260px}}
+dialog{border:0;padding:0;width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;background:#151413;color:var(--ink)}
+dialog::backdrop{background:#000}
+dialog[open]{animation:fade .4s ease}
+@keyframes fade{from{opacity:0}}
+.room{min-height:100%;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);background:radial-gradient(ellipse 40% 55% at 27% 10%,rgba(var(--light),.22),transparent 70%),linear-gradient(#232221 70%,#4a3622 70%,#2e2217)}
+.stage{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding:90px 6% 0;position:relative}
+.stage .pc{width:min(380px,80%);position:relative;z-index:1}
+.stage svg{width:100%;height:auto;display:block}
+.stage .pc.v{width:min(640px,94%)}
+.vid{background:#111;padding:10px;border-radius:6px;box-shadow:0 20px 40px #000a}.vid iframe{display:block;width:100%;aspect-ratio:16/9;border:0}
+.plinth{width:min(300px,64%);height:clamp(120px,22vh,220px);background:linear-gradient(90deg,#d9d5ce,#f4f1ec 40%,#cfcac2);box-shadow:0 30px 40px #0009;margin-top:-2px;position:relative}
+.plinth::before{content:"";position:absolute;left:0;right:0;top:0;height:8px;background:#fbfaf7}
+.panel{background:var(--label);color:var(--lk);margin:clamp(16px,3vw,40px);padding:clamp(22px,3vw,40px);align-self:center;box-shadow:0 20px 50px #0008;max-height:calc(100dvh - 48px);overflow:auto}
+.panel .n{font-family:"Work Sans",sans-serif;font-weight:700;color:var(--red);font-size:15px}
+.panel h2{font-size:clamp(24px,2.8vw,34px);margin:6px 0 10px}
+.panel .meta{font-family:"Work Sans",sans-serif;font-size:14px;color:#5d5852;display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 14px;margin:0 0 18px}
+.panel .meta dt{font-weight:600;color:var(--lk)}.panel .meta dd{margin:0}
+.pq{font-family:"EB Garamond",Georgia,serif;font-size:clamp(21px,2.4vw,26px);line-height:1.3;margin:0 0 16px}
+.panel p{margin:0 0 12px}
+.xtra{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:0}.xtra button{padding:0;border:0;background:#111;cursor:zoom-in;box-shadow:0 4px 10px #0004;transition:transform .15s}.xtra button:hover,.xtra button:focus-visible{transform:translateY(-2px)}.xtra img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+.cnote{margin:14px 0 0;max-width:640px;padding:10px 14px;border:2px dotted var(--mute);background:rgba(255,255,255,.06);font:17px/1.6 "Work Sans",system-ui,sans-serif}.cnote a{color:inherit;text-decoration:underline}.cap{margin:10px auto 12px;text-align:center;font:13px/1.4 "Work Sans",sans-serif;color:#d8d1c5}
+.xcap{margin:6px 0 16px;font:500 13px "Work Sans",sans-serif;color:#5d5852}
+.lb{position:fixed;inset:0;z-index:20;background:#0b0b0bf2;display:flex;align-items:center;justify-content:center;padding:56px 64px}.lb[hidden]{display:none}
+.lb img{max-width:100%;max-height:100%;object-fit:contain;box-shadow:0 20px 50px #000}
+.lb button{position:absolute;min-width:48px;min-height:48px;border:1px solid #ffffff55;background:#ffffff14;color:#fff;font:600 22px "Work Sans",sans-serif;cursor:pointer}
+.lb .lbx{top:14px;right:14px}.lb .lbp{left:12px;top:50%;transform:translateY(-50%)}.lb .lbn{right:12px;top:50%;transform:translateY(-50%)}
+.lb .lbc{position:absolute;bottom:16px;left:0;right:0;text-align:center;color:#cfc8bd;font:14px "Work Sans",sans-serif}
+.bay.wide{grid-column:span 2}.bay.wide .obj{max-width:500px}
+.grp{display:none;gap:10px;align-items:flex-end}.grp.ok{display:flex}.grp.ok+svg{display:none}
+.gf{flex:1;min-width:0;background:#151413;padding:5px;box-shadow:0 12px 20px #0009}.gf img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border:5px solid #f7f5f1;background:#f7f5f1}
+.credit{font-family:"Work Sans",sans-serif;font-size:13px;color:#5d5852;border-top:1px solid #d8d3cb;padding-top:12px;margin-top:8px}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.b{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid var(--lk);background:var(--lk);color:var(--label);font:600 15px "Work Sans",sans-serif;text-decoration:none;cursor:pointer}
+.b.o{background:transparent;color:var(--lk)}
+.top{position:absolute;top:14px;left:16px;right:16px;display:flex;justify-content:space-between;align-items:center;z-index:2;font-family:"Work Sans",sans-serif;font-size:14px;color:var(--mute)}
+.top button{min-height:44px;padding:0 16px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.25);color:var(--ink);cursor:pointer;font:600 14px "Work Sans",sans-serif}
+@media(max-width:820px){.room{grid-template-columns:minmax(0,1fr);background:#232221}.stage{padding-top:76px;background:radial-gradient(ellipse 60% 60% at 50% 0,rgba(var(--light),.22),transparent 70%),linear-gradient(#232221 72%,#4a3622 72%)}.plinth{height:70px}.panel{max-height:none;margin:0}}
+.ph{display:none;box-shadow:0 16px 28px #0009}.ph img{display:block;width:100%;height:auto}
+.ph.ok{display:block}.ph.ok+svg{display:none}
+.ph-screen{background:#141414;padding:8px;border-radius:6px}.ph-screen img{aspect-ratio:16/9;object-fit:cover}
+.ph-art{padding:12px;background:linear-gradient(135deg,#d9b46a,#8e6a2c 45%,#c59a4c 70%,#6e4f1e)}.ph-art img{outline:5px solid #3d2e17}
+.ph-photo{padding:12px;background:#f7f5f1;border:6px solid #1a1918}
+</style>
+<dialog id="dlg" aria-labelledby="pT"><div class="room" id="room"></div><div class="lb" id="lb" hidden role="dialog" aria-label="Enlarged image"><img id="lbi" alt=""><button class="lbx" data-lb="x" aria-label="Close enlarged image">×</button><button class="lbp" data-lb="p" aria-label="Previous image">‹</button><button class="lbn" data-lb="n" aria-label="Next image">›</button><div class="lbc" id="lbc"></div></div></dialog>
+
+<script>
+{
+
+
+const LINKS={
+ becky:'https://img.youtube.com/vi/B_PDZfAXxgM/hqdefault.jpg',
+ stoehr:'',
+ frontline:'',
+ purdue:'',
+ mothers:'',
+ spoon:'',
+ stockbridge:'',
+ goldin:''
+};
+
+const VIDEO={becky:'B_PDZfAXxgM'};
+const canEmbed=location.protocol==='https:';
+const S=[
+ {id:'becky',no:'I',call:'MS-OP-01 / I',label:['Fentanyl Addict','Interview: Becky'],box:'#cf9f5f',
+  title:'Fentanyl Addict Interview—Becky',creator:'Soft White Underbelly',date:'2023',format:'Video interview',
+  quote:'',
+  text:["Soft White Underbelly’s 2023 interview of Becky, a woman suffering from fentanyl addiction, is a video monologue that offers a striking view of the origins and effects of drug addiction in the US. Becky describes the oblivious comments that she receives from people who place the blame on her for her addiction. She says people ask her why she doesn’t “just” get clean (Soft White Underbelly 2023, 15:59). This outlook on addiction treats the disease as a choice, placing the burden of getting clean on her as if it were something she could simply do on a whim. This anecdote shows that the ignorance of people who have never experienced addiction is blatant, yet people don’t know what they don’t know: the pull of addiction and the terror of getting clean.", "Becky details the blame that turns inward on herself when she says, “the games we play with ourselves in our mind and the way the addiction feeds that, you know, stigma on ourselves and our perception of ourselves” (Soft White Underbelly 2023, 20:04). She notes that the comments around her and the social sentiments surrounding addiction create a view of herself as the one to blame. Her details reveal that this sort of self-stigmatization leads to a lower feeling of her self-worth, as she continues, “I used to be my biggest fan but now I think I’m my worst enemy” (Soft White Underbelly 2023, 22:23). Her story is not hers alone: Bakos-Block et al. (2024) found that 14 of the 20 mothers they interviewed in a study described similar shame and guilt that lasted throughout their recovery, and also fueled continued use. Blame from others became a blame of herself, and that shame kept her stuck in addiction."],
+  transition:"While Becky’s self-image is given a voice in her Soft White Underbelly interview as the product of the blame of others, Stoehr uses art to capture and elicit emotions about how the public really sees addicts and the feeling of being in addiction.",
+  cite:'Soft White Underbelly. 2023. “Fentanyl Addict Interview—Becky.” YouTube video. Accessed October 13, 2026.',
+  url:'https://www.youtube.com/watch?v=B_PDZfAXxgM',go:'Watch the interview'},
+ {id:'stoehr',no:'II',call:'MS-OP-01 / II',label:['William','Stoehr Art'],box:'#9fb3b8',
+  title:'William Stoehr Art',creator:'William Stoehr',date:'n.d.',format:'Painting',
+  quote:'',
+  text:["Stoehr’s portraits of people suffering from addiction are grotesque, yet so vulnerably human that they evoke emotions of desolation, disgust, and shame. The hand over the mouth in this portrait reads as silence, as if holding back a cry. The eyes are painted dark and wet-looking with a heaviness that draws you in. They sit on the rough and cracked face, weathered with pain. The gold is scraped over the black and dark blue face, signifying a spark of worth amidst the pain and outward despair. This portrait places the grotesque way people in addiction are seen next to the distraught emotion that shows their humanity. Stoehr invites viewers to “construct a narrative about the person depicted” (Stoehr n.d.), but most see only the grotesque. The emotions in his art are not limited to the canvas, however. Stoehr wrote in his online gallery, “My sister died of an opioid overdose. She might still be alive if it were not for prescription opioids and stigma” (Stoehr n.d.). He knows first-hand what it is like to be a relative of someone who suffers from the stigma of addiction and its mental health consequences. He continues, “Stigma is a powerful barrier to prevention, diagnosis, treatment and recovery. It shapes how we see ourselves and how we see others” (Stoehr n.d.). His concerns are not his alone, though. A 2017 study found that 78.1% of U.S. adults agreed that people with prescription opioid addiction are to blame for their problem (Kennedy-Hendricks et al. 2017). This statistic is evidence of widespread ignorance of the opioid crisis and of the advantages taken by Purdue Pharma. This blame takes a toll on mental health: “Stigma isolates them, exacerbating their condition” (Volkow, quoted in Stoehr n.d.). Perhaps if this statistic were lower, people like Stoehr’s sister would still be alive."],
+  transition:"Looking at Stoehr, the creative nature of this piece is well elaborated on for the viewer by his comments reflecting on his sister’s passing. Next in the exhibit are more of these stories, collected by PBS. The large number of these stories demonstrates how widespread the issue of stigma is, but we will look at only a few to capture another angle on the issue of addiction stigma’s implications on mental health.",
+  cite:'Stoehr, William. n.d. Portrait from the <i>Emma</i> series. Painting. William Stoehr Art. Accessed October 13, 2026.',
+  url:'https://www.williamstoehrart.com/',go:'View the artwork'},
+ {id:'frontline',no:'III',call:'MS-OP-01 / III',label:['The Social','Stigma'],box:'#cf9f5f',
+  title:'The Social Stigma (Heroin Stories)',creator:'FRONTLINE, PBS',date:'n.d.',format:'Web collection',
+  quote:'',
+  text:["FRONTLINE’s Heroin Stories online viewing domain, “The Social Stigma,” is a collection of perspectives and quotations from people who are close to those who have felt the struggle of addiction. The specific narratives we point out in this exhibit include that of Cheryl, who lost her son to addiction. She insists that rather than a moral failing, addiction is a disease (FRONTLINE n.d.). Cheryl is adamant in her first-hand view, one that many people never glimpse: addiction is not a free choice that most people desire to take. The next is from Katie, who writes, “The stigma needs to be removed. It can happen to any family” (FRONTLINE n.d.). Katie’s account, with support from all the other sentiments of the website, reveals an idea: really the only people who understand the depth and truth of the situation are those who tragically live it as the brother, the mother, the sister, the father, and so on, of the addict, or as the addict themselves. This is also supported in a study on addicts and the stigma they face socially, with a participant stating, “They look at us like junkies” (Muncan et al. 2020). Katie’s words are in contrast to how the greater society sees these families. In a national survey, 67.5% of people agreed that they would not want a person with an addiction to marry into their family (Kennedy-Hendricks et al. 2017). This judgment does not only include addicts themselves; it reaches the people who love them. Dr. Kimberly Blake, whose son died of an overdose, said, “I was hospitalized with depression because I couldn’t face another Mother’s Day without him” (NPR 2022). This shows the far-reaching toll of addiction on mental health on everyone involved."],
+  transition:"FRONTLINE shows that families carry both grief and the stigma associated with being a family member of an addict, revealing terrible consequences for mental health. In the next exhibit, we will uncover a sculpture that is a protest response to the real culprits who are to blame for the opioid crisis: the pharmaceutical companies.",
+  cite:'FRONTLINE. n.d. “The Social Stigma.” <i>Heroin Stories</i>. PBS. Accessed October 13, 2026.',
+  url:'https://www.pbs.org/wgbh/frontline/interactive/heroin-stories/theme/the-social-stigma.html',go:'Read the accounts'},
+ {id:'spoon',no:'IV',call:'MS-OP-01 / IV',label:['Purdue','(Opioid Spoon)'],box:'#9fb3b8',
+  title:'Purdue (The Opioid Spoon)',creator:'Domenic Esposito',date:'2018',format:'Sculpture',
+  quote:'',
+  text:["The eight-hundred-pound forged steel sculpture of a burnt drug spoon displayed in this exhibit was left outside of Purdue Pharma’s headquarters in protest of their malicious practices. It was placed in Stamford, Connecticut, on June 22, 2018 (Esposito 2018). Esposito, the artist, watched his brother endure a 14-year addiction. In his mind, it was symbolized by a bent spoon that his mother screamed after finding. He said, “The spoon has always been an albatross for my family” (Esposito 2018). He talks about how the addiction in his family moved him to create such a sculpture, speaking on the effects that it had on his mom, who took a lot of shame for her son’s addiction, whereas big pharma, which was really to blame, took none. He continues, “This is just a movement for accountability” (Esposito 2018). The spoon delivers the blame to the company’s door. It represents the large toll that addiction has had on his life. It also names the affluent company as the sole reason for his brother’s issues, which placed such a great burden on his life. He aims to expose a construct of influence that the pharmaceutical companies have had on people, creating a web of addiction (Associated Press 2019b). Esposito’s story exposes how social stigma on addicts and blame affect not only the mental health of stigmatized addicts but also the people around them. This connects to why many families move from hiding to speaking out against the real culprits, as Esposito did with his sculpture. McGinty et al. (2016) support this with their analysis of U.S. news stories about prescription painkiller abuse, finding that news outlets named drug dealing as a bigger problem in addiction, forgetting the role of drug companies. The media has taught the public to see addicts as criminals, and that’s exactly the blame the spoon pushes back onto Purdue. What’s ironic is that the gallery owner who aided in placing the sculpture was arrested, while the Sacklers, who were responsible for thousands of deaths, were just being sued in a civil matter (Esposito 2018). Overall, the Esposito family’s private symbol of shame became a fitting public symbol of blame for the Sacklers."],
+  transition:"While Esposito’s sculpture embodies the blame being put back on Purdue’s doorstep rather than in his brother’s bedroom, the next exhibit shows a photography project exposing the real life behind the spoon. This exhibit includes journal entries and photos of addicts and their everyday lives.",
+  cite:'Esposito, Domenic. 2018. <i>Purdue</i>. Forged steel sculpture, installed outside Purdue Pharma headquarters, Stamford, CT, June 22, 2018. In Associated Press, “Drug Spoon Sculpture Placed Outside Drugmaker Purdue Pharma’s Headquarters.” <i>NBC News</i>, June 23, 2018.',
+  url:'https://www.nbcnews.com/news/us-news/drug-spoon-sculpture-placed-outside-drugmaker-purdue-pharma-s-headquarters-n886036',go:'See the sculpture'},
+ {id:'stockbridge',no:'V',call:'MS-OP-01 / V',label:['Kensington','Blues'],box:'#cf9f5f',
+  title:'Kensington Blues',creator:'Jeffrey Stockbridge',date:'2008–2014',format:'Photography series',
+  quote:'',
+  text:["Jeffrey Stockbridge’s Kensington Blues (2008–2014) is a collection of large format portraits of people living with addiction within the Kensington Avenue neighborhood in North Philadelphia, Pennsylvania. It includes photos of the people themselves as well as journal entries from them, and photos of the landscape they inhabit. The two women featured in this exhibit are Lauren and Corinne, two young women suffering from the disease of addiction. According to Stockbridge, his purpose is to “offer a humanizing perspective of addiction” and “challenge the negative stereotypes and stigmas that do so much harm” (Stockbridge 2008–2014). Stockbridge affirms that stigma surrounding the ever-present drug crisis is socially the norm in the United States. He also ties stigma to the harm done to so many people’s mental health. He offers a separate explanation of how people in Philadelphia got stuck in addiction, writing, “When the jobs dried up, the drugs flooded in” (Stockbridge 2008–2014). This challenges the narrative that people choose this life for themselves. This stigma is not only socially challenging, but it can lead to worse outcomes. Bakos-Block et al. (2024) found that fear of judgment led people to hide and avoid care, which kept them in the cycle of use. Even further than the immediate and apparent mental health issues associated with it, stigma creates an ever-worsening cycle that deepens addictions and leaves people without a way to get help. Lauren’s journal illustrates this cycle in her own words: “Eventually family and friends turn their backs on you, and more often than not, you even began to hate yourself for the things you’ve done and person/thing that you’ve become” (Stockbridge 2008–2014). Similarly, photos of journals allow the people whom the public blames to speak their truth for themselves, and what they describe is pain, not choice."],
+  transition:"This artifact meaningfully tells a story in many different ways, through words and through images: the immediate life of an addict and the struggles they face, particularly with stigma. The next artifact we will look at is a protest from Nan Goldin, a former addict who went further, using this experience of vulnerability and misplaced shame to protest the Sacklers, the family who is to blame for the introduction of the drugs she abused into the public sphere.",
+  cite:'Stockbridge, Jeffrey. 2008–2014. <i>Kensington Blues</i>. Photographs and handwritten journal entries. Accessed December 16, 2026.',
+  url:'https://jeffreystockbridge.com/',go:'Visit the artist’s site'},
+ {id:'goldin',no:'VI',call:'MS-OP-01 / VI',label:['P.A.I.N. at the','Guggenheim'],box:'#9fb3b8',
+  title:'P.A.I.N. Prescription Protest at the Guggenheim',creator:'Nan Goldin and P.A.I.N.',date:'2019',format:'Protest art',
+  quote:'',
+  text:["This exhibit represents a protest by Nan Goldin and her group P.A.I.N. (Prescription Addiction Intervention Now). The group dropped fake OxyContin prescriptions made out to Richard Sackler into the rotunda in the Guggenheim Museum. The Guggenheim was chosen because the museum held a Sackler Center for Arts Education, and was financially tied to the dirty money of opioids. The slips were an ironic reminder of Richard Sackler’s promise of a “blizzard of prescriptions” (Angeleti 2019). Protesters then lay on the floor as if dead, showing that the people buried by his blizzard were the victims. In an email, Richard Sackler also said Purdue should blame people who became addicted, calling them reckless “abusers,” instead of the drug they created solely to make money (Associated Press 2019a). The company that caused the blizzard buried the people in it. Goldin herself was prescribed OxyContin after surgery, saying, “I took it for those reasons and I ended up locked in my room for three years” (Angeleti 2019). This illustrates the intense pull the drug has on all people, even those who just need surgery, and the harm to the mental health of a person in addiction, all for the greed of a family. As Goldin puts it, “the Sacklers have premeditatedly gotten people addicted for profit” (Moynihan 2019). Kennedy-Hendricks et al. (2017) recommend reframing the crisis around systemic causes like pharmaceutical marketing, which is exactly what the protest did. The protests helped incline the Metropolitan Museum, the Guggenheim, and the Louvre to remove the Sackler name from their exhibits (Gross 2023). Goldin, who once blamed herself and was blamed for her addiction, refuses the shame and turns the blame on the real perpetrators, the people who profited from death and despair."],
+  transition:"This protest sums up what action can look like when the people who are oppressed and blamed by social norms and ideas stand up and speak up for their stories. It brings us towards the end of the exhibit, where we can look at all of the artifacts together as important examples of perspective and truth, helping us to empathize and reduce our preconceived notions about addiction.",
+  cite:'<i>ARTnews</i>. 2019. “‘They Should Be in Jail’: Nan Goldin, Anti-Sackler Opioid Activists Take Fight to Guggenheim, Met.” <i>ARTnews</i>, February 2019.',
+  url:'https://www.artnews.com/art-news/news/nan-goldin-sackler-protest-met-museum-guggenheim-11874/',go:'See the photo (ARTnews)'}
+];
+const OBJ={
+ becky:`<svg viewBox="0 0 220 200"><g filter="url(#sh)"><path d="M96 150h28l8 26H88z" fill="#2a2a2a"/><ellipse cx="110" cy="178" rx="42" ry="7" fill="#1e1e1e"/>
+  <rect x="8" y="14" width="204" height="138" rx="8" fill="#151515"/><rect x="16" y="22" width="188" height="118" rx="3" fill="url(#scr)"/>
+  <ellipse cx="102" cy="72" rx="32" ry="40" fill="#cfcfcf" opacity=".22" filter="url(#bl)"/><path d="M60 140c8-34 30-44 44-44s38 12 46 44z" fill="#000" opacity=".45"/>
+  <circle cx="110" cy="80" r="17" fill="#fff" opacity=".88"/><path d="M105 71v18l15-9z" fill="#111"/>
+  <rect x="16" y="22" width="188" height="118" fill="url(#glass)"/></g></svg>`,
+ stoehr:`<svg viewBox="0 0 220 260"><g filter="url(#sh)"><rect x="10" y="6" width="200" height="248" fill="url(#gold)"/><rect x="22" y="18" width="176" height="224" fill="#3d2e17"/>
+  <rect x="28" y="24" width="164" height="212" fill="#cfd3d6"/>
+  <g filter="url(#bl)"><ellipse cx="106" cy="104" rx="52" ry="66" fill="#d6ad52" opacity=".9"/><ellipse cx="96" cy="170" rx="58" ry="40" fill="#25293a" opacity=".85"/>
+  <ellipse cx="62" cy="196" rx="14" ry="20" fill="#8d6bd0" opacity=".8"/><ellipse cx="150" cy="190" rx="12" ry="18" fill="#8d6bd0" opacity=".7"/><ellipse cx="132" cy="70" rx="26" ry="20" fill="#e6c977" opacity=".8"/></g>
+  <rect x="28" y="24" width="164" height="212" filter="url(#grain)" fill="#000" opacity=".25"/></g></svg>`,
+ frontline:`<svg viewBox="0 0 220 200"><g filter="url(#sh)"><rect x="6" y="10" width="208" height="170" fill="#5b4330"/><rect x="14" y="18" width="192" height="154" fill="url(#cork)"/>
+  <g fill="url(#paper)"><rect x="26" y="30" width="72" height="50" transform="rotate(-4 62 55)"/><rect x="112" y="28" width="80" height="54" transform="rotate(3 152 55)"/><rect x="30" y="96" width="78" height="56" transform="rotate(2 69 124)"/><rect x="120" y="98" width="70" height="58" transform="rotate(-3 155 127)"/></g>
+  <g stroke="#7c8aa0" stroke-width="1.4" opacity=".7"><path d="M34 46h52M34 54h46M34 62h50M120 44h60M120 52h54M120 60h58M38 112h56M38 120h52M38 128h58M128 114h48M128 122h52M128 130h44"/></g>
+  <g fill="#b23a2b"><circle cx="62" cy="34" r="4"/><circle cx="152" cy="32" r="4"/><circle cx="69" cy="100" r="4"/><circle cx="155" cy="102" r="4"/></g></g></svg>`,
+ purdue:`<svg viewBox="0 0 220 200"><g filter="url(#sh)"><rect x="14" y="150" width="192" height="34" fill="#2b2a29"/><rect x="14" y="150" width="192" height="5" fill="#4a4846"/>
+  <g transform="rotate(-6 90 110)"><rect x="40" y="56" width="92" height="104" fill="url(#paper)"/><g stroke="#888" stroke-width="1.3"><path d="M50 74h60M50 84h72M50 92h68M50 100h72M50 108h52M50 118h70M50 126h64M50 134h70M50 142h40"/></g><path d="M50 66h36" stroke="#333" stroke-width="3"/></g>
+  <g transform="rotate(5 140 110)"><rect x="98" y="50" width="92" height="106" fill="url(#paper)"/><g stroke="#888" stroke-width="1.3"><path d="M108 76h66M108 86h72M108 94h60M108 102h70M108 110h72M108 120h56M108 128h70M108 136h64"/></g><path d="M108 62h46" stroke="#333" stroke-width="3"/></g>
+  <rect x="14" y="26" width="192" height="124" fill="url(#glass)" stroke="#d9e2e6" stroke-opacity=".35"/></g></svg>`,
+ spoon:`<svg viewBox="0 0 220 200"><g filter="url(#sh)"><rect x="18" y="150" width="184" height="26" fill="#d9d5ce"/><rect x="18" y="150" width="184" height="4" fill="#f4f1ec"/>
+  <defs><linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfd3d6"/><stop offset=".5" stop-color="#7b8087"/><stop offset="1" stop-color="#3e4247"/></linearGradient></defs>
+  <path d="M30 128c20-6 60-16 96-22" stroke="url(#steel)" stroke-width="12" stroke-linecap="round" fill="none"/>
+  <ellipse cx="160" cy="104" rx="44" ry="26" fill="url(#steel)" transform="rotate(-8 160 104)"/>
+  <ellipse cx="160" cy="102" rx="32" ry="16" fill="#2a2522" transform="rotate(-8 160 102)"/><ellipse cx="156" cy="100" rx="14" ry="6" fill="#5a4a3c" opacity=".8" transform="rotate(-8 156 100)"/>
+  <path d="M60 140l-2 10M150 128l2 22" stroke="#3e4247" stroke-width="5"/></g></svg>`,
+ stockbridge:`<svg viewBox="0 0 220 260"><g filter="url(#sh)"><rect x="14" y="6" width="192" height="248" fill="#151413"/><rect x="24" y="16" width="172" height="228" fill="#f7f5f1"/>
+  <rect x="44" y="40" width="132" height="168" fill="#6b7f8c"/><rect x="44" y="150" width="132" height="58" fill="#7d6e5e"/>
+  <circle cx="110" cy="106" r="24" fill="#3a3230"/><path d="M70 208c4-40 22-60 40-60s36 20 40 60z" fill="#2b2a33"/>
+  <rect x="44" y="40" width="132" height="168" fill="url(#glass)"/></g></svg>`,
+ goldin:`<svg viewBox="0 0 220 260"><g filter="url(#sh)"><rect x="14" y="6" width="192" height="248" fill="#151413"/><rect x="24" y="16" width="172" height="228" fill="#f7f5f1"/>
+  <rect x="40" y="32" width="140" height="196" fill="#d8d4cc"/>
+  <g fill="none" stroke="#9a958c" stroke-width="5"><path d="M40 70c30 14 110 14 140 0"/><path d="M40 112c30 14 110 14 140 0"/><path d="M40 154c30 14 110 14 140 0"/><path d="M40 196c30 14 110 14 140 0"/></g>
+  <g fill="#fff" stroke="#bdb7ad" stroke-width=".6"><rect x="62" y="56" width="9" height="6" transform="rotate(20 66 59)"/><rect x="118" y="48" width="9" height="6" transform="rotate(-25 122 51)"/><rect x="92" y="84" width="9" height="6" transform="rotate(40 96 87)"/><rect x="146" y="92" width="9" height="6" transform="rotate(10 150 95)"/><rect x="70" y="122" width="9" height="6" transform="rotate(-35 74 125)"/><rect x="128" y="136" width="9" height="6" transform="rotate(55 132 139)"/><rect x="100" y="166" width="9" height="6" transform="rotate(-15 104 169)"/><rect x="58" y="178" width="9" height="6" transform="rotate(30 62 181)"/><rect x="152" y="182" width="9" height="6" transform="rotate(-45 156 185)"/><rect x="84" y="206" width="9" height="6" transform="rotate(12 88 209)"/><rect x="124" y="212" width="9" height="6" transform="rotate(-20 128 215)"/></g>
+  <rect x="40" y="32" width="140" height="196" fill="url(#glass)"/></g></svg>`,
+ mothers:`<svg viewBox="0 0 220 200"><g filter="url(#sh)"><path d="M110 40C80 30 40 30 14 38v128c26-8 66-8 96 2z" fill="url(#paper)"/><path d="M110 40c30-10 70-10 96-2v128c-26-8-66-8-96 2z" fill="url(#paper)"/>
+  <path d="M110 40v128" stroke="#c8c1b2" stroke-width="2"/><path d="M26 54h70" stroke="#222" stroke-width="5"/><path d="M26 66h56" stroke="#222" stroke-width="5"/>
+  <g stroke="#9a948a" stroke-width="1.3"><path d="M26 84h72M26 92h72M26 100h68M26 108h72M26 116h60M26 124h72M26 132h70M26 140h64M124 54h70M124 62h72M124 70h64M124 78h72M124 86h70M124 94h60M124 110h72M124 118h66M124 126h72M124 134h58"/></g>
+  <path d="M14 166c26-8 66-8 96 2 30-10 70-10 96-2v6c-26-8-66-8-96 2-30-10-70-10-96-2z" fill="#8a8173"/></g></svg>`
+};
+const KIND={becky:'screen',stoehr:'art',frontline:'photo',spoon:'photo',stockbridge:'photo',goldin:'photo',purdue:'photo',mothers:'photo'};
+const pic=id=>`<span class="ph ph-${KIND[id]}"><img data-id="${id}" alt=""></span>${OBJ[id]}`;
+const EXT=['jpg','jpeg','png','webp'];
+function loadPics(root){root.querySelectorAll('.ph img').forEach(img=>{const id=img.dataset.id,list=[...(LINKS[id]?[LINKS[id]]:[]),...EXT.map(e=>'./'+id+'.'+e)];let k=0;const box=img.parentNode;img.addEventListener('load',()=>box.classList.add('ok'));img.addEventListener('error',()=>{k++;if(k<list.length)img.src=list[k]});img.src=list[0]})}
+const LINK2={goldin:{url:'https://www.nytimes.com/2019/02/09/arts/protesters-guggenheim-sackler.html',go:'Read the New York Times article'}};
+const CAPTION={becky:'Video: Soft White Underbelly, “Fentanyl Addict Interview—Becky,” YouTube, 2023.',stoehr:'Image: William Stoehr, portrait from the Emma series, William Stoehr Art (n.d.).',spoon:'Photo: Associated Press, via NBC News, 2018. Domenic Esposito’s Purdue outside Purdue Pharma, Stamford, CT.',stockbridge:'Photos and journal pages: Jeffrey Stockbridge, Kensington Blues, 2008–2014.',goldin:'Photo: ARTnews, 2019. P.A.I.N. protest in the Guggenheim rotunda, February 9, 2019.'};
+const TEXTDOC={frontline:{pull:'An addictive brain is a diseased brain and not a moral failure on the one suffering from addiction.',by:'Cheryl, Mountainside, N.J., who lost her son',src:'FRONTLINE, PBS, Heroin Stories',paras:["It hijacks the brain and we need to arrest the addiction, not the person…to help stop the progression of the disease without stigmatizing the person as bad, but suffering from mental illness that addiction brings, by chemically altering the brains structure. The brain gets hijacked and wired only to seek what it now believes it lacks to be normal. The brain stops making serotonin and dopamine on its own and craves the opiates to feel well and not get sick. An addictive brain is a diseased brain and not a moral failure on the one suffering from addiction, but by a society/government that has failed morally to protect our citizens and loved ones from the profiteers of prescription drugs who have dirty hands in this epidemic.", "We lost our morality and compass when we allowed profit over human lives. Stop the prescribing of these opiates to children/adults that are not in chronic pain. The FDA needs to be held accountable for their poor judgment of allowing these powerful opiates to be prescribed and for not stopping the many deaths this epidemic has caused by heroin addiction due to big pharma.", "…My son died -- the unidentified young face of addiction that stopped Times Square the morning of April 12, 2013. He relapsed and fell into the subway and was electrocuted by the third rail. It was not suicide or anything other than another beautiful son/daughter losing their battle with addiction and the heartless society that shames them."]}};
+const EXTRA={stockbridge:['stockbridge-2.jpg','stockbridge-3.jpg','stockbridge-4.jpg']};
+const tdoc=(id,big)=>{const d=TEXTDOC[id];if(!big)return `<span class="tdoc pull"><span class="tdq">“${esc(d.pull)}”</span><span class="tdb">— ${esc(d.by)}</span><span class="tds">${esc(d.src)}</span></span>`;return `<span class="tdoc${big?' big':''}"><span class="tdh">${esc(d.by)}</span>${d.paras.map(p=>`<span class="tdp">${esc(p)}</span>`).join('')}<span class="tds">${esc(d.src)}</span></span>`};
+const files=id=>[id+'.jpg',...(EXTRA[id]||[])];
+const grp=id=>`<span class="grp">${files(id).map(f=>`<span class="gf"><img src="./${f}" alt=""></span>`).join('')}</span>${OBJ[id]}`;
+const MEDIUM={becky:'Digital video, color, sound',stoehr:'Painting',frontline:'First-person accounts, collected online',spoon:'Forged steel',stockbridge:'Photographs and handwritten journal entries',goldin:'Protest action with printed paper prescription slips'};
+const SRC={becky:'Soft White Underbelly, YouTube',stoehr:'William Stoehr Art',frontline:'FRONTLINE, PBS',spoon:'Associated Press, NBC News',stockbridge:'Jeffrey Stockbridge',goldin:'Photo: ARTnews, 2019'};
+const MED={becky:'Digital video',stoehr:'Painting',frontline:'Collected accounts',spoon:'Sculpture',stockbridge:'Photographs and handwritten journal entries',goldin:'Protest art',purdue:'News report',mothers:'Journal article'};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const short=s=>s.title.length>60?s.label.join(' '):s.title;
+
+$('wall').style.setProperty('--n',S.length+S.filter(x=>EXTRA[x.id]).length);
+$('wall').innerHTML=S.map((s,i)=>`<div class="bay"><button class="obj" data-id="${s.id}" aria-label="Open exhibit ${i+1}: ${esc(s.title)}">${TEXTDOC[s.id]?tdoc(s.id):EXTRA[s.id]?grp(s.id):pic(s.id)}</button>
+ <button class="wl" data-id="${s.id}" aria-label="View exhibit: ${esc(s.title)}"><span class="ar">${esc(s.creator)}</span><span class="ti"><i>${esc(s.title)}</i>, ${s.date}</span><span class="md">${esc(MEDIUM[s.id]||MED[s.id])}</span><span class="cr">${esc(SRC[s.id]||'')}</span></button></div>`).join('');
+loadPics($('wall'));
+document.querySelectorAll('#wall .grp img').forEach(im=>{im.addEventListener('load',()=>im.closest('.grp').classList.add('ok'));im.addEventListener('error',()=>im.parentNode.remove())});
+const SCHOLARLY=[
+ {cite:'Moynihan, Colin. 2019. “Opioid Protest at Guggenheim Targets Sackler Family, Museum Donors.” <i>New York Times</i>, February 9, 2019.',url:'https://www.nytimes.com/2019/02/09/arts/protesters-guggenheim-sackler.html'},
+ {cite:'Bakos-Block, Christine, Andrea Yatsco, A. Sarah Cohen, Francine Vega, and Tiffany Champagne-Langabeer. 2024. “‘My Addiction Doesn’t Define Me’—Experiences of Stigma among Mothers with Opioid Use Disorder.” <i>Pharmacoepidemiology</i> 3 (1): 57–68.',url:'https://doi.org/10.3390/pharma3010004'},
+ {cite:'Kennedy-Hendricks, Alene, Colleen L. Barry, Sarah E. Gollust, Margaret E. Ensminger, Margaret S. Chisolm, and Emma E. McGinty. 2017. “Social Stigma Toward Persons With Prescription Opioid Use Disorder: Associations With Public Support for Punitive and Public Health–Oriented Policies.” <i>Psychiatric Services</i> 68 (5): 462–69.',url:'https://doi.org/10.1176/appi.ps.201600056'},
+ {cite:'McGinty, Emma E., Alene Kennedy-Hendricks, Julia Baller, Jeff Niederdeppe, Sarah Gollust, and Colleen L. Barry. 2016. “Criminal Activity or Treatable Health Condition? News Media Framing of Opioid Analgesic Abuse in the United States, 1998–2012.” <i>Psychiatric Services</i> 67 (4): 405–11.',url:'https://doi.org/10.1176/appi.ps.201500065'},
+ {cite:"American Society of Addiction Medicine. 2019. “Definition of Addiction.” Accessed December 16, 2026.",url:"https://www.asam.org/quality-care/definition-of-addiction"},
+ {cite:"Associated Press. 2019a. “Drug Maker Pushed OxyContin Despite Danger Signs, Prosecutor Says.” <i>PBS NewsHour</i>, January 17, 2019.",url:"https://www.pbs.org/newshour/nation/drug-maker-pushed-oxycontin-despite-danger-signs-prosecutor-says"},
+ {cite:"Associated Press. 2019b. “Giant Heroin Spoon Sculpture Appears outside Offices of Rhode Island-Based Pharmaceutical Company.” <i>Global News</i>, February 8, 2019.",url:"https://globalnews.ca/news/4938807/heroin-spoon-sculpture-rhode-island-pharmaceutical-company"},
+ {cite:"Centers for Disease Control and Prevention. n.d. “Understanding the Opioid Overdose Epidemic.” Accessed December 16, 2026.",url:"https://www.cdc.gov/overdose-prevention/about/understanding-the-opioid-overdose-epidemic.html"},
+ {cite:"Esch, Caitlin. 2017. “How One Sentence Helped Set Off the Opioid Crisis.” <i>Marketplace</i>, December 13, 2017.",url:"https://www.marketplace.org/2017/12/13/health-care/uncertain-hour/opioid"},
+ {cite:"National Institute on Drug Abuse. 2020. “Addressing the Stigma That Surrounds Addiction.” Nora’s Blog, April 2020.",url:"https://nida.nih.gov/about-nida/noras-blog/2020/04/addressing-stigma-surrounds-addiction"},
+ {cite:"NPR. 2022. “Victims of the Opioid Crisis Formally Confront the Sackler Family.” March 10, 2022.",url:"https://www.npr.org/2022/03/10/1085174528"},
+ {cite:"Muncan, Brandon, Suzan M. Walters, Jerel Ezell, and Danielle C. Ompad. 2020. “‘They Look at Us Like Junkies’: Influences of Drug Use Stigma on the Healthcare Engagement of People Who Inject Drugs in New York City.” <i>Harm Reduction Journal</i> 17: 53.",url:"https://doi.org/10.1186/s12954-020-00399-8"},
+ {cite:"Angeleti, Gabriella. 2019. “Nan Goldin’s Anti-Opioid Activist Group Storms New York Museums.” <i>The Art Newspaper</i>, February 10, 2019.",url:"https://www.theartnewspaper.com/2019/02/10/nan-goldins-anti-opioid-activist-group-storms-new-york-museums"},
+ {cite:"Gross, Terry. 2023. “‘All the Beauty and the Bloodshed’ Chronicles Nan Goldin’s Career of Art and Activism.” <i>Fresh Air</i>, NPR, February 9, 2023.",url:"https://michiganpublic.org/2023-02-09/all-the-beauty-and-the-bloodshed-chronicles-nan-goldins-career-of-art-and-activism"}
+];
+$('bib').innerHTML=[...S,...SCHOLARLY].sort((a,b)=>a.cite.replace(/<[^>]+>/g,'').localeCompare(b.cite.replace(/<[^>]+>/g,''))).map(s=>`<li>${s.cite} <a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.url)}</a>.</li>`).join('');
+
+function open(id){
+ const i=S.findIndex(s=>s.id===id);if(i<0)return;const s=S[i],p=S[(i+S.length-1)%S.length],n=S[(i+1)%S.length];
+ $('room').innerHTML=`<div class="stage"><div class="top"><span>Gallery 1 · Exhibit ${i+1} of ${S.length}</span><button data-act="close">Back to gallery</button></div>
+  ${VIDEO[s.id]&&canEmbed?`<div class="pc v"><div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(VIDEO[s.id])}?rel=0" title="${esc(s.title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>${CAPTION[s.id]?`<p class="cap">${esc(CAPTION[s.id])}</p>`:''}</div><div class="plinth"></div>`:`<div class="pc${TEXTDOC[s.id]?' tx':''}">${TEXTDOC[s.id]?tdoc(s.id,1):pic(s.id)}${CAPTION[s.id]?`<p class="cap">${esc(CAPTION[s.id])}</p>`:''}</div><div class="plinth"></div>`}</div>
+ <div class="panel"><span class="n">Exhibit ${i+1}</span><h2 id="pT">${esc(s.title)}</h2>
+  <dl class="meta"><dt>Creator</dt><dd>${esc(s.creator)}</dd><dt>Date</dt><dd>${s.date}</dd><dt>Medium</dt><dd>${MED[s.id]}</dd></dl>
+  ${s.quote?`<p class="pq">${esc(s.quote)}</p>`:''}${EXTRA[s.id]?`<div class="xtra">${files(s.id).map((f,k)=>`<button data-k="${k}" aria-label="Enlarge image ${k+1} of ${files(s.id).length}"><img src="./${f}" alt=""></button>`).join('')}</div><p class="xcap">Click any image to enlarge it.</p>`:''}${s.text.length?s.text.map(t=>`<p>${esc(t)}</p>`).join(''):``}${s.transition?`<p><em>${esc(s.transition)}</em></p>`:``}
+  <div class="credit">${s.cite}</div>
+  <div class="acts"><a class="b" href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.go)} ↗</a>${LINK2[s.id]?`<a class="b o" href="${esc(LINK2[s.id].url)}" target="_blank" rel="noopener">${esc(LINK2[s.id].go)} ↗</a>`:''}</div>
+  <div class="acts" style="justify-content:space-between"><button class="b o" data-act="go" data-id="${p.id}">← Exhibit ${i?i:S.length}</button><button class="b o" data-act="go" data-id="${n.id}">Exhibit ${(i+1)%S.length+1} →</button></div></div>`;
+ loadPics($('room'));
+ $('room').querySelectorAll('.xtra img').forEach(im=>im.addEventListener('error',()=>im.parentNode.remove()));
+
+ if(!$('dlg').open)$('dlg').showModal();
+ $('dlg').scrollTop=0;
+ if(location.hash!=='#'+id)history.replaceState(null,'','#'+id);
+}
+$('dlg').addEventListener('close',()=>{if(location.hash)history.replaceState(null,'',location.pathname+location.search)});
+let LB={list:[],k:0};
+function lbShow(){$('lbi').src='./'+LB.list[LB.k];$('lbc').textContent=(LB.k+1)+' of '+LB.list.length;$('lb').hidden=false;$('lb').querySelector('.lbx').focus()}
+function lbClose(){$('lb').hidden=true}
+$('lb').addEventListener('click',e=>{const b=e.target.closest('[data-lb]');if(!b){if(e.target===$('lb'))lbClose();return}e.stopPropagation();const a=b.dataset.lb;if(a==='x')lbClose();if(a==='p'){LB.k=(LB.k+LB.list.length-1)%LB.list.length;lbShow()}if(a==='n'){LB.k=(LB.k+1)%LB.list.length;lbShow()}});
+$('dlg').addEventListener('cancel',e=>{if(!$('lb').hidden){e.preventDefault();lbClose()}});
+$('dlg').addEventListener('keydown',e=>{if($('lb').hidden)return;if(e.key==='ArrowRight'){LB.k=(LB.k+1)%LB.list.length;lbShow()}if(e.key==='ArrowLeft'){LB.k=(LB.k+LB.list.length-1)%LB.list.length;lbShow()}if(e.key==='Escape'){e.preventDefault();lbClose()}});
+$('dlg').addEventListener('click',e=>{const t=e.target.closest('.xtra [data-k]');if(t){LB={list:[...$('room').querySelectorAll('.xtra [data-k] img')].map(im=>im.getAttribute('src').replace('./','')),k:0};LB.k=[...$('room').querySelectorAll('.xtra [data-k]')].indexOf(t);lbShow();return}const b=e.target.closest('[data-act]');if(!b)return;if(b.dataset.act==='close')$('dlg').close();if(b.dataset.act==='go')open(b.dataset.id)});
+document.addEventListener('click',e=>{const b=e.target.closest('#wall [data-id]');if(b)open(b.dataset.id)});
+const route=()=>{const h=location.hash.slice(1);if(S.some(s=>s.id===h))open(h)};
+window.addEventListener('hashchange',route);route();
+}
+</script>
+</body>
+</html>
